@@ -177,3 +177,28 @@ The five screenshots show creating and reading `notes.txt`, appending a second l
 | Update | [Original text and appended second line](set1/n3-file-manager/screenshots/N3_UPDATES.png) |
 | Delete | [Deleted notes.txt](set1/n3-file-manager/screenshots/N3_DELETE.png) |
 | List | [Three remaining files with full details](set1/n3-file-manager/screenshots/N3_LISTS.png) |
+
+## Set 2 Activities
+
+| Activity | Description | Folder |
+| --- | --- | --- |
+| N4 - Basic HTTP Server | Serves Home, About, Contact, and a 404 page using Node.js http. | [N4](set2/n4-server/) |
+
+### Run N4
+
+From the repository root, run:
+
+```sh
+node set2/n4-server/index.js
+```
+
+No extra packages are needed. Keep the terminal running; press Ctrl+C to stop.
+
+| Page | Browser URL | Screenshot |
+| --- | --- | --- |
+| Home | http://localhost:8000/ | [Home](set2/n4-server/screenshots/N4_HOME.png) |
+| About | http://localhost:8000/about | [About](set2/n4-server/screenshots/N4_ABOUT.png) |
+| Contact | http://localhost:8000/contact | [Contact](set2/n4-server/screenshots/N4_CONTACT.png) |
+| Page not found (404) | http://localhost:8000/missing | [404](set2/n4-server/screenshots/N4_404.png) |
+
+![N4 Home page with the author's name and browser address bar](set2/n4-server/screenshots/N4_HOME.png)
