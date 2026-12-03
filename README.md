@@ -183,6 +183,7 @@ The five screenshots show creating and reading `notes.txt`, appending a second l
 | Activity | Description | Folder |
 | --- | --- | --- |
 | N4 - Basic HTTP Server | Serves Home, About, Contact, and a 404 page using Node.js http. | [N4](set2/n4-server/) |
+| N5 - REST-style API | Manages student records through five JSON endpoints. | [N5](set2/n5-api/) |
 
 ### Run N4
 
@@ -202,3 +203,17 @@ No extra packages are needed. Keep the terminal running; press Ctrl+C to stop.
 | Page not found (404) | http://localhost:8000/missing | [404](set2/n4-server/screenshots/N4_404.png) |
 
 ![N4 Home page with the author's name and browser address bar](set2/n4-server/screenshots/N4_HOME.png)
+
+### Run N5
+
+From the repository root, run:
+
+```sh
+node set2/n5-api/index.js
+```
+
+Open `http://localhost:3000/api/students`. No extra packages are needed. Records reset when the server restarts.
+
+See the short [endpoint README](set2/n5-api/README.md) for GET, POST, PUT, and DELETE.
+
+![N5 GET all students showing three records and the author's name](set2/n5-api/screenshots/N5_GET_ALL.png)
