@@ -184,6 +184,7 @@ The five screenshots show creating and reading `notes.txt`, appending a second l
 | --- | --- | --- |
 | N4 - Basic HTTP Server | Serves Home, About, Contact, and a 404 page using Node.js http. | [N4](set2/n4-server/) |
 | N5 - REST-style API | Manages student records through five JSON endpoints. | [N5](set2/n5-api/) |
+| N6 - Middleware and API Testing | Adds request logging and a shared JSON response header to the API. | [N6](set2/n6-middleware/) |
 
 ### Run N4
 
@@ -217,3 +218,13 @@ Open `http://localhost:3000/api/students`. No extra packages are needed. Records
 See the short [endpoint README](set2/n5-api/README.md) for GET, POST, PUT, and DELETE.
 
 ![N5 GET all students showing three records and the author's name](set2/n5-api/screenshots/N5_GET_ALL.png)
+
+### Run N6
+
+```sh
+node set2/n6-middleware/index.js
+```
+
+Use Postman with `http://localhost:3001`. See the [N6 guide](set2/n6-middleware/README.md) and [written answers](set2/n6-middleware/N6_answers.docx).
+
+![N6 Postman GET response and terminal logger showing the author's name](set2/n6-middleware/screenshots/N6_GET_ALL.png)
